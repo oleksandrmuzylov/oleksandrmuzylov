@@ -3,7 +3,6 @@
 **Independent analytical portal of Ukraine:** verification of PlayCity licenses, audit of payment gateways, bonus conditions and 21+ security standards.
 
 ### 🔗 Our Ecosystem
-*   **Website:** [casinobitz.co.ua](https://casinobitz.co.ua/)
 *   **Telegram Channel:** [t.me/s/casinobitz_ua](https://t.me/s/casinobitz_ua)
 *   **Author Profile (Gravatar):** [gravatar.com/scrumptiouslytheoristda1ff89f66](https://gravatar.com/scrumptiouslytheoristda1ff89f66)
 
