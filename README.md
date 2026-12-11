@@ -5,7 +5,7 @@
 ### 🔗 Our Ecosystem
 *   **Website:** [casinobitz.co.ua](https://casinobitz.co.ua/)
 *   **Telegram Channel:** [t.me/s/casinobitz_ua](https://t.me/s/casinobitz_ua)
-*   **Author Profile (Gravatar):** [gravatar.com/casinobitzcoua](https://gravatar.com/casinobitzcoua)
+*   **Author Profile (Gravatar):** [gravatar.com/casinobitzcoua]([https://gravatar.com/casinobitzcoua](https://gravatar.com/scrumptiouslytheoristda1ff89f66))
 
 ### 📊 Focus Areas
 *   Regulatory compliance (PlayCity, tax 23%)
