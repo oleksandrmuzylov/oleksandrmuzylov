@@ -1,16 +1,16 @@
-## Hi there 👋
+# CasinoBitz Ukraine Analytics
 
-<!--
-**oleksandrmuzylov/oleksandrmuzylov** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Independent analytical portal of Ukraine:** verification of PlayCity licenses, audit of payment gateways, bonus conditions and 21+ security standards.
 
-Here are some ideas to get you started:
+### 🔗 Our Ecosystem
+*   **Website:** [casinobitz.co.ua](https://casinobitz.co.ua/)
+*   **Telegram Channel:** [t.me/s/casinobitz_ua](https://t.me/s/casinobitz_ua)
+*   **Author Profile (Gravatar):** [gravatar.com/casinobitzcoua](https://gravatar.com/casinobitzcoua)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📊 Focus Areas
+*   Regulatory compliance (PlayCity, tax 23%)
+*   FinTech & Payment Security (MCC 7995, Privat24, Monobank)
+*   Responsible Gambling (21+)
+
+---
+*This repository serves as a public profile and methodology hub for the CasinoBitz editorial team.*
